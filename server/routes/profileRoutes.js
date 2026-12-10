@@ -4,6 +4,7 @@ import { uploadCandidateResume } from "../controllers/profileController.js";
 import express from "express";
 import {getProfile ,updateProfile,} from "../controllers/profileController.js";
 import authMiddleware from "../middleware/authMiddleware.js";
+import roleMiddleware from "../middleware/roleMiddlware.js";
 
 const router = express.Router();
 
